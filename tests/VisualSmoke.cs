@@ -21,6 +21,7 @@ internal static class VisualSmoke
         string[] names = { "LoginForm", "CriarContaForm", "RecuperarSenhaForm", "RedefinirSenhaForm", "PrincipalForm",
             "ClientesForm", "UsuariosForm", "AparelhosForm", "PecasForm", "OrdensForm", "OrdemForm", "AbrirOrdemForm", "MovimentoForm", "HistoricoForm", "PerfilForm" };
         int assertions = 0;
+        Size tamanhoPadrao = Size.Empty;
         Assert(app.GetType("Tecnologia.Tema") == null && app.GetType("Tecnologia.LayoutTelas") == null && app.GetType("Tecnologia.AcessoLayout") == null, "As telas não podem depender do tema global"); assertions++;
         foreach (string name in names)
         {
@@ -35,6 +36,10 @@ internal static class VisualSmoke
                 object key = loadKey.GetValue(null);
                 events.RemoveHandler(key, events[key]);
                 form.Show(); Application.DoEvents(); form.PerformLayout();
+                if (tamanhoPadrao == Size.Empty) tamanhoPadrao = form.ClientSize;
+                Assert(form.ClientSize == tamanhoPadrao, name + ": tamanho inicial " + form.ClientSize +
+                    ", esperado " + tamanhoPadrao);
+                assertions++;
                 form.Location = Point.Empty;
                 List<Control> all = Descendants(form).ToList();
                 foreach (FieldInfo field in type.GetFields(BindingFlags.Instance | BindingFlags.NonPublic))

@@ -73,7 +73,7 @@ namespace Tecnologia
             this.AutoSizeMode = (System.Windows.Forms.AutoSizeMode)1;
             this.AutoScroll = true;
             this.BackgroundImageLayout = (System.Windows.Forms.ImageLayout)3;
-            this.ClientSize = new System.Drawing.Size(1060, 720);
+            this.ClientSize = new System.Drawing.Size(1000, 660);
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.Name = "MovimentoForm";
             // tablelayoutpanel1
@@ -686,7 +686,7 @@ namespace Tecnologia
             this.flowlayoutpanel13.Controls.Add(this.btnSalvar);
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.btnSalvar.Click += new System.EventHandler(this.btnSalvar_Click);
             this.Load += new System.EventHandler(this.MovimentoForm_Load);
             this.panel6.SizeChanged += new System.EventHandler(this.flowlayoutpanel7_Redimensionar);

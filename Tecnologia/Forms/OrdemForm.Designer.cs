@@ -125,7 +125,7 @@ namespace Tecnologia
             this.AutoSizeMode = (System.Windows.Forms.AutoSizeMode)1;
             this.AutoScroll = true;
             this.BackgroundImageLayout = (System.Windows.Forms.ImageLayout)3;
-            this.ClientSize = new System.Drawing.Size(1060, 720);
+            this.ClientSize = new System.Drawing.Size(1000, 660);
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.Name = "OrdemForm";
             // tablelayoutpanel1
@@ -1636,7 +1636,7 @@ namespace Tecnologia
             this.flowlayoutpanel28.Controls.Add(this.btnHistorico);
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.btnSalvar.Click += new System.EventHandler(this.btnSalvar_Click);
             this.btnEntregar.Click += new System.EventHandler(this.btnEntregar_Click);
             this.btnHistorico.Click += new System.EventHandler(this.btnHistorico_Click);

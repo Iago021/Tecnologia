@@ -271,7 +271,7 @@ namespace Tecnologia
             this.BackColor = Color.FromArgb(245, 248, 247);
             this.BackgroundImage = (Image)recursos.GetObject("$this.BackgroundImage");
             this.BackgroundImageLayout = ImageLayout.Stretch;
-            this.ClientSize = new Size(900, 638);
+            this.ClientSize = new Size(1000, 660);
             this.Font = new Font("Segoe UI", 10F);
             this.ForeColor = Color.FromArgb(21, 59, 50);
             this.MinimumSize = new Size(460, 360);

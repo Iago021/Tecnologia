@@ -48,7 +48,7 @@ namespace Tecnologia
             this.AutoSizeMode = (System.Windows.Forms.AutoSizeMode)1;
             this.AutoScroll = true;
             this.BackgroundImageLayout = (System.Windows.Forms.ImageLayout)3;
-            this.ClientSize = new System.Drawing.Size(1040, 780);
+            this.ClientSize = new System.Drawing.Size(1000, 660);
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.Name = "RecuperarSenhaForm";
             // picturebox1
